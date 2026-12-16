@@ -12,8 +12,7 @@ permissions:
 
 jobs:
   test:
-    # Self-hosted: GitHub-hosted runners cannot pull from the internal ECR.
-    runs-on: prod-linux-s
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
