@@ -6,10 +6,6 @@ on:
     - master
   pull_request:
 
-permissions:
-  contents: read
-  id-token: write
-
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -33,11 +29,6 @@ jobs:
 
       - name: vet
         run: make vet
-
-      - name: Log in to the internal ECR (Elasticsearch image)
-        uses: doctolib/actions/docker-login@c52129b2151eff53d33b76945b78051b017bd40f # docker-login-v3.1.0
-        with:
-          registry: 269888887942.dkr.ecr.eu-west-1.amazonaws.com
 
       - name: testacc
         run: make testacc
