@@ -1,6 +1,6 @@
 services:
   elasticsearch:
-    image: docker.elastic.co/elasticsearch/elasticsearch:8.17.3
+    image: 269888887942.dkr.ecr.eu-west-1.amazonaws.com/elasticsearch:8.19.26@sha256:d71769f4e1145dca3794a04ddcd67e12f1299048b3232025e55feda799904a5d
     container_name: elasticsearch-test
     environment:
       - discovery.type=single-node
